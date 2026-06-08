@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e1ddce;
+    color: #333333;
+}
+
+/* Estilização do Cabeçalho */
+header {
+    background-color: #4A90E2;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(73, 67, 67, 0.1);
+}
+
+h3 {
+    color: #4A90E2;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f4f7f6;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style-position: inside;
+    padding-left: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Estilização do Rodapé */
+footer {
+    position: fixed; /* Trava o elemento na tela */
+    left: 0;
+    bottom: 0;       /* Cola ele exatamente no fundo */
+    width: 100%;     /* Garante que ele ocupe toda a largura */
+    
+    background-color: #4A90E2; /* Dá uma cor de fundo para o conteúdo de trás não aparecer misturado */
+    text-align: center;
+    padding: 15px;
+    color: #f9f9f9;
+    font-size: 0.9rem;
+}
+
+/* Estilo do Botão */
+#botao-tema {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: white;
+    color: #4A90E2;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#botao-tema:hover {
+    background-color: #f4f7f6;
+    transform: scale(1.05); /* Efeito de crescer levemente ao passar o mouse */
+}
+
+/*** Modo escuro */
+/* Classe do Modo Escuro (que o JavaScript vai ativar) */
+body.modo-escuro {
+    background-color: #1a1a1a;
+    color: #f4f7f6;
+}
+header.modo-escuro {
+    background-color: #333333;
+    color: #f4f7f6;
+}
+footer.modo-escuro {
+    background-color: #333333;
+    color: #f4f7f6;
+}
+
+body.modo-escuro section {
+    background-color: #2a2a2a;
+    color: #ffffff;
+}
